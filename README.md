@@ -9,3 +9,5 @@
    [strawpage](https://mintcandy.straw.page) •   [atabook](https://milestailsprower.atabook.org) • [pronouns](https://en.pronouns.page/@tailsthefox) • [guns.lol](https://guns.lol/milestailsprower)
 
   $${\color{#FFD73F}\text{read my strawpage if you wanna learn more about me}}$$
+
+&nbsp;
