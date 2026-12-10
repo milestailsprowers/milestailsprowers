@@ -3,6 +3,7 @@
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Asap+Condensed&size=50&duration=3000&pause=250&color=FFD73F&center=true&vCenter=true&width=600&height=100&lines=i+wanna+fly+high+!!+;so+i+can+reach+the..;highest+of+all+the+heavens+!!)](https://git.io/typing-svg)
 
 <img width="250" height="35" alt="IMG_6763" src="https://github.com/user-attachments/assets/6fc0fd9d-d961-4411-a00a-5f2ebcb2a46a" />
+
 <img width="320" height="247" alt="Untitled354_20261210132234" src="https://github.com/user-attachments/assets/99e1b608-ebb0-4739-aa7b-cc341a8fb8e6" />
 
 
