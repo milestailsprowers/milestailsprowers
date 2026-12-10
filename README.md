@@ -11,3 +11,12 @@
   $${\color{#FFD73F}\text{read my strawpage if you wanna learn more about me}}$$
 
 &nbsp;
+lalala wip
+───🌟🦊🛠️───
+Miles/Tails
+─-- ⋆⋅☆⋅⋆ ──
+𝘈𝘣𝘵 𝘮𝘦!(•́⍜•̀)
+🔴𝘕𝘢𝘮𝘦:
+🟡𝘈𝘨𝘦:
+🔵𝘱𝘳𝘰𝘯𝘰𝘶𝘯𝘴:
+─-- ⋆⋅☆⋅⋆ ──
