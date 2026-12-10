@@ -4,6 +4,7 @@
 
 <img width="425" height="250" alt="IMG_7301" src="https://github.com/user-attachments/assets/f78ede69-b179-474c-b417-52d34c3cb17b" />
 
+ &nbsp;
  
    [strawpage](https://mintcandy.straw.page) •   [atabook](https://milestailsprower.atabook.org) • [pronouns](https://en.pronouns.page/@tailsthefox) • [guns.lol](https://guns.lol/milestailsprower)
 
