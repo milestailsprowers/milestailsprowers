@@ -18,7 +18,8 @@
   $${\color{#FFD73F}\text{read my strawpage if you wanna learn more about me}}$$
 
 &nbsp;
-<img width="640" height="480" alt="IMG_6501" src="https://github.com/user-attachments/assets/933acd9b-2de2-4c6e-b591-02f569304b9b" />
+<img width="111" height="103" alt="IMG_6671" src="https://github.com/user-attachments/assets/fe1c518f-211e-458a-a17d-bc2185d27834" />
+
 
 
 $${\color{#FFD73F}\text{───🌟🦊🛠️───}}$$ 
