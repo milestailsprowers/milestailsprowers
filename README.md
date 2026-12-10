@@ -25,7 +25,7 @@
 
 $${\color{#FFD73F}\text{───🌟🦊🛠️───}}$$ 
 $${\color{#FFD73F}\text{Miles/Tails}}$$ 
-$${\color{#FFD73F}\text{he/him}}$$ 
+$${\color{#FFD73F}\text{he/him • fox/foxs}}$$ 
 $${\color{#FFD73F}\text{read strawpage for dni info !!}}$$ 
 $${\color{#FFD73F}\text{─-- ⋆⋅☆⋅⋆ ──}}$$ 
 
