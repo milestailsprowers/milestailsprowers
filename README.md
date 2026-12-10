@@ -1,1 +1,1 @@
-# wip
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Asap+Condensed&duration=4500&pause=1000&color=FFD73F&center=true&width=435&lines=i+wanna+fly+high+so+i+can+reach+the+highest+of+all+the+heavens+)](https://git.io/typing-svg)
