@@ -13,14 +13,9 @@
 &nbsp;
 
 
-───🌟🦊🛠️───
+$${\color{#FFD73F}\text{───🌟🦊🛠️───}}$$ 
+$${\color{#FFD73F}\text{Miles/Tails}}$$ 
+$${\color{#FFD73F}\text{he/him}}$$ 
+$${\color{#FFD73F}\text{read strawpage for dni info !!}}$$ 
+$${\color{#FFD73F}\text{─-- ⋆⋅☆⋅⋆ ──}}$$ 
 
-𝘈𝘣𝘵 𝘮𝘦!
-
-Miles/Tails
-
-he/him
-
-read my strawpage for dni info !!
-
-─-- ⋆⋅☆⋅⋆ ──
