@@ -11,16 +11,16 @@
   $${\color{#FFD73F}\text{read my strawpage if you wanna learn more about me}}$$
 
 &nbsp;
-lalala wip
+
 
 ───🌟🦊🛠️───
 
 𝘈𝘣𝘵 𝘮𝘦!
 
-🔴𝘕𝘢𝘮𝘦: Miles/Tails
+Miles/Tails
 
-🟡𝘈𝘨𝘦: 16
+he/him
 
-🔵𝘱𝘳𝘰𝘯𝘰𝘶𝘯𝘴: he/him
+read my strawpage for dni info !!
 
 ─-- ⋆⋅☆⋅⋆ ──
