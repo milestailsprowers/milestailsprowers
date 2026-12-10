@@ -22,7 +22,6 @@
 &nbsp;
 <img width="111" height="103" alt="IMG_6671" src="https://github.com/user-attachments/assets/fe1c518f-211e-458a-a17d-bc2185d27834" />
 
-12/6/26 note: im not doing the best mentally and im struggling with a lot of anxiety lately. i just need a few days to a week alone with my close friends. mostly while im on pony town, i’ll have do not interact in my name, but not always and please feel free to talk to me if it’s not there. also please feel free to talk to me on my strawpage even if dni is in my name!! ^^
 
 $${\color{#FFD73F}\text{───🌟🦊🛠️───}}$$ 
 $${\color{#FFD73F}\text{Miles/Tails}}$$ 
