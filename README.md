@@ -1,3 +1,3 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Asap+Condensed&duration=4500&pause=1000&color=FFD73F&center=true&width=435&lines=i+wanna+fly+high+so+i+can+reach+the+highest+of+all+the+heavens+)](https://git.io/typing-svg)
 
-<img width="600" height="600" alt="Untitled353_20261210120357" src="https://github.com/user-attachments/assets/fa767e68-19fb-4da8-8f81-d4e6fae88fd0" />
+<img width="300" height="300" alt="Untitled353_20261210120357" src="https://github.com/user-attachments/assets/fa767e68-19fb-4da8-8f81-d4e6fae88fd0" />
