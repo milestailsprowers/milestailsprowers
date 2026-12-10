@@ -1,6 +1,6 @@
 <div align="center">
   
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Asap+Condensed&size=50&duration=3000&pause=250&color=FFD73F&center=true&vCenter=true&width=600&height=55&lines=i+wanna+fly+high+!!+;so+i+can+reach+the..;highest+of+all+the+heavens+!!)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Asap+Condensed&size=50&duration=3000&pause=250&color=FFD73F&center=true&vCenter=true&width=600&height=100&lines=i+wanna+fly+high+!!+;so+i+can+reach+the..;highest+of+all+the+heavens+!!)](https://git.io/typing-svg)
 
 <img width="425" height="250" alt="IMG_7301" src="https://github.com/user-attachments/assets/f78ede69-b179-474c-b417-52d34c3cb17b" />
 
