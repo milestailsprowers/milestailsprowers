@@ -21,3 +21,4 @@ $${\color{#FFD73F}\text{he/him}}$$
 $${\color{#FFD73F}\text{read strawpage for dni info !!}}$$ 
 $${\color{#FFD73F}\text{─-- ⋆⋅☆⋅⋆ ──}}$$ 
 
+<img width="320" height="247" alt="Untitled354_20261210132234" src="https://github.com/user-attachments/assets/30e512ca-fb94-4c1b-aab6-766c984b9ead" />
