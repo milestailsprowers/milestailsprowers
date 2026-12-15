@@ -12,7 +12,7 @@
 
 
 
-‼️PLEASE READ; hey please stop talking about the self harm gimmick that i was sent. originally i shared what happened because i felt comfortable enough to do so, but i dont like that im hearing about it all the time in the sth area. its extremely triggering for me, so yeah,, stop talking about it,, and stop spreading misinformation about it too. i dont want to answer any questions about the art so please.. dont ask me and dont ask my friends. im not comfortable with this being a topic people discuss. if this note makes 0 sense then it wasn’t for you so don’t worry !! thanks stoptalkingabouttheselfharmgimmick bye !!
+‼️PLEASE READ; MENTIONS OF SELFHARM: hey please stop talking about the self harm gimmick that i was sent. originally i shared what happened because i felt comfortable enough to do so, but i dont like that im hearing about it all the time in the sth area. its extremely triggering for me, so yeah,, stop talking about it,, and stop spreading misinformation about it too. i dont want to answer any questions about the art so please.. dont ask me and dont ask my friends. im not comfortable with this being a topic people discuss. if this note makes 0 sense then it wasn’t for you so don’t worry !! thanks stoptalkingabouttheselfharmgimmick bye !!
 
 
  &nbsp;
