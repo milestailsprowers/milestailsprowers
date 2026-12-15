@@ -23,6 +23,8 @@
   
   $${\color{#FFD73F}\text{read my strawpage if you wanna learn more about me}}$$
 
+hey please stop talking about the self harm gimmick that i was sent. originally i shared what happened because i felt comfortable enough to do so, but i dont like that im hearing about it all the time in the sth area. its extremely triggering for me, especially when it was implied that I WAS THE REASON behind the harm. so yeah,, stop talking about it,, and stop spreading misinformation about it. thanks bye 
+
 &nbsp;
 <img width="111" height="103" alt="IMG_6671" src="https://github.com/user-attachments/assets/fe1c518f-211e-458a-a17d-bc2185d27834" />
 
