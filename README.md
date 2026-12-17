@@ -9,8 +9,6 @@
 <img width="250" height="35" alt="IMG_6763" src="https://github.com/user-attachments/assets/6fc0fd9d-d961-4411-a00a-5f2ebcb2a46a" />
 
 <img width="425" height="250" alt="IMG_7301" src="https://github.com/user-attachments/assets/f78ede69-b179-474c-b417-52d34c3cb17b" />
-
- &nbsp;
  
    [strawpage](https://mintcandy.straw.page) •   [atabook](https://milestailsprower.atabook.org) • [pronouns](https://pronouns.cc/@milestailsprower) • [guns.lol](https://guns.lol/milestailsprower)
    
