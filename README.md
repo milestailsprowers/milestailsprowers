@@ -12,7 +12,7 @@
  
    [strawpage](https://mintcandy.straw.page) •   [atabook](https://milestailsprower.atabook.org) • [pronouns](https://pronouns.cc/@milestailsprower) • [guns.lol](https://guns.lol/milestailsprower)
    
-  $${\color{#FFD73F}\text{read my NEW strawpage}}$$
+  $${\color{#FFD73F}\text{read my NEW strawpage !! ^^}}$$
   
   $${\color{#FFD73F}\text{the self proclaimed tails of ponytown..!!}}$$
 
