@@ -18,14 +18,9 @@
 
 
 &nbsp;
-<img width="111" height="103" alt="IMG_6671" src="https://github.com/user-attachments/assets/fe1c518f-211e-458a-a17d-bc2185d27834" />
 
 
-$${\color{#FFD73F}\text{───🌟🦊🛠️───}}$$ 
-$${\color{#FFD73F}\text{Miles/Tails}}$$ 
-$${\color{#FFD73F}\text{he/him • fox/foxs}}$$ 
-$${\color{#FFD73F}\text{read strawpage for dni info !!}}$$ 
-$${\color{#FFD73F}\text{─-- ⋆⋅☆⋅⋆ ──}}$$ 
+
 
 
 <img width="320" height="247" alt="Untitled354_20261210132234" src="https://github.com/user-attachments/assets/99e1b608-ebb0-4739-aa7b-cc341a8fb8e6" />
