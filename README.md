@@ -14,7 +14,9 @@
    
   $${\color{#FFD73F}\text{read my strawpage for dni information}}$$
   
-  $${\color{#FFD73F}\text{i struggle a lot with my mental health so please be understanding}}$$
+at the time of writing this, im having a HORRIBLE time. im probably gonna need a few days to recover from this. feel free to talk to me on my strawpage but please sont speak to me ingame if “dni” is in my name
+
+im genuinely shaking im so tired of being abusing me like this,, and i just let them because thats who i am. please just leave me alone !! i cant do thisanymore. stop
 
 
 &nbsp;
