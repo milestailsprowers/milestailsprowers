@@ -14,6 +14,8 @@
    
   $${\color{#FFD73F}\text{read my strawpage for dni information}}$$
   
+  $${\color{#FFD73F}\text{send me stuff n i’ll reply!!!! yayie!!!!}}$$
+  
 
 
 &nbsp;
