@@ -16,7 +16,14 @@
   
   $${\color{#FFD73F}\text{send me stuff n i’ll reply!!!! yayie!!!!}}$$
   
+hi random but dni if you shame people for not being into politics, ESPECIALLY if they’re a kid (under 18). politics are genuinely so stressful and negatively impactful on people’s mental health and im so sick of seeing LITTLE KIDS getting shamed for it because theyre being “ignorant”. dude, they cant even vote yet, god forbid a 16 year old doesnt wanna think about the wars happening across the world because thats fucking terrible and we have our own lives and mental issues to worry about !! god forbid a kid wants to be a kid !! 
 
+
+“well a 16 year old is barely a kid. theyre basically an adult and need to start worrying about mature concepts” the only other people who’d argue this would be pedophiles and creeps so yeah that says a lot.
+
+politics are really scary, it’s understandable if even an adult would like to avoid those topics and you shouldnt shame people for it. at 15 i was sent horrible things because i didn’t want to be involved with politics. it hurt my mental health so greatly and it made me stressed and angry, not to mention 15 is a literal drooling kid who shouldnt be forced to worry about these things. 
+
+get involved with politics if you want, show the world your thoughts and opinions. or dont, and thats just as okay. sorry for the rant im just really tired of all this toxicity, especially because it’s pressuring minors specifically into doing things that might be harming them. just because you can handle everything happening in the world doesnt mean all of us can, i know for sure i cant.
 
 &nbsp;
 
