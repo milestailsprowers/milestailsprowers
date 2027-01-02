@@ -19,7 +19,6 @@
   
   $${\color{#FFD73F}\text{sign my strawpage or whisper me ><}}$$
 
-im back in my cutecore phase AAAHHH!!! should i link my tumblr where i post pictures of my room, repost things, and stuff? i havent posted on tumblr in a bit and my room looks different now but idk it’s still whimsical to look at. answer this in the gimmicks on my strawpage or something 👀 
   
 
 &nbsp;
